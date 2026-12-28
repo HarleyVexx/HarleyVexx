@@ -1,8 +1,7 @@
-import react from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  plugins: [react()],
+  base: '/HarleyVexx/',
   server: {
     port: 5173,
     open: true,
